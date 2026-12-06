@@ -1,0 +1,48 @@
+% Pandoc LaTeX template for this paper (pdflatex + natbib/bibtex).
+% main.tex is GENERATED from paper/whitepaper.md by scripts/build_paper.sh; edit the markdown, not main.tex.
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage{amsmath,amssymb}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage{graphicx}
+\setkeys{Gin}{keepaspectratio}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{float}
+\floatplacement{figure}{htbp}
+\usepackage{xcolor}
+\usepackage[round,authoryear]{natbib}
+\DeclareUnicodeCharacter{2264}{\ensuremath{\le}}
+\DeclareUnicodeCharacter{2265}{\ensuremath{\ge}}
+\DeclareUnicodeCharacter{2192}{\ensuremath{\rightarrow}}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\DeclareUnicodeCharacter{2016}{\ensuremath{\Vert}}
+\DeclareUnicodeCharacter{2218}{\ensuremath{\circ}}
+\DeclareUnicodeCharacter{03B8}{\ensuremath{\theta}}
+\DeclareUnicodeCharacter{03C1}{\ensuremath{\rho}}
+\DeclareUnicodeCharacter{03C4}{\ensuremath{\tau}}
+\DeclareUnicodeCharacter{2248}{\ensuremath{\approx}}
+\usepackage{footnotehyper}
+\makesavenoteenv{longtable}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!60!black}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\makeatother
+\usepackage{caption}
+\captionsetup{font=small}
+\title{$title$$if(subtitle)$\\[4pt]\large $subtitle$$endif$}
+\author{$for(author)$$author$$sep$ \and $endfor$}
+\date{$date$}
+\begin{document}
+\maketitle
+$body$
+\bibliographystyle{plainnat}
+\bibliography{refs}
+\end{document}
